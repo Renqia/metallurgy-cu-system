@@ -15,6 +15,7 @@ ruoyi/            后端工程（ruoyi-admin 为启动模块；冶金业务代�
 ruoyi-ui/         前端工程（Vue 3 + Vite；冶金业务页面位于 src/views/metallurgy）
 sql/metallurgy/   业务脚本（mt_schema 建表、mt_menu / mt_menu_v2 菜单、mt_data 示例数据）
 运行说明.md        编译与运行说明（从零复现系统的步骤）
+docs/             项目文档与说明书（开发文档、提交自检表、说明书 Word/PDF、关键代码文档）
 ```
 
 ## 功能模块
@@ -26,6 +27,14 @@ sql/metallurgy/   业务脚本（mt_schema 建表、mt_menu / mt_menu_v2 菜单�
 - 敏感性分析与方案对比
 - 计算记录（输入/结果快照，可追溯）
 - 系统基础（登录、用户、角色、菜单权限，复用框架）
+
+## 项目文档
+
+`docs/` 收录与源码配套的项目文档（快照日期 2026-12-03）：
+
+- `docs/开发文档/`：需求与范围、数据字典、接口约定、测试与验收、开发交接
+- `docs/提交自检表.md`：交付物清单与逐项自检
+- `docs/说明书/`：软件说明书（Word / PDF 预览）与关键代码文档
 
 ## 环境要求
 
